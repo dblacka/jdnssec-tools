@@ -441,7 +441,7 @@ public class ZoneVerifier {
 
   private int processNSEC(Name n, Set<Integer> typeset) {
     MarkRRset rrset = mNSECMap.get(n);
-    if (n == null) {
+    if (rrset == null) {
       log.warning("Missing NSEC for " + n);
       return 1;
     }
