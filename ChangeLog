@@ -1,3 +1,7 @@
+2026-12-07  David Blacka <david@blacka.com>
+
+        * Fix error message when verifying a zone with a missing apex NSEC
+
 2026-11-15  David Blacka <david@blacka.com>
 
         * Update commons-cli to 1.11.0
